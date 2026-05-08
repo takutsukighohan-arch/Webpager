@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hobbies</title>
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:Arial, sans-serif;
+      background:linear-gradient(180deg, skyblue, white);
+      color:#0f172a;
+    }
+
+    .navbar{
+      width:100%;
+      background:#ffffff;
+      padding:15px 0;
+      position:fixed;
+      top:0;
+      z-index:1000;
+      border-bottom:1px solid #cbd5e1;
+    }
+
+    .nav-container{
+      margin:0 40px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .navbar h1{
+      color:#0284c7;
+    }
+
+    .navbar ul{
+      list-style:none;
+      display:flex;
+      gap:18px;
+    }
+
+    .navbar a{
+      color:#0f172a;
+      text-decoration:none;
+      font-size:14px;
+    }
+
+    section{
+      margin:100px 40px;
+      padding:80px 20px;
+      text-align:center;
+      background:#ffffff;
+      border-radius:10px;
+      border:1px solid #e2e8f0;
+    }
+
+    .grid{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:15px;
+      margin-top:20px;
+    }
+
+    .card{
+      background:#f1f5f9;
+      padding:20px;
+      border-radius:10px;
+      width:180px;
+      text-decoration:none;
+      color:#0f172a;
+      transition:0.3s;
+    }
+
+    .card:hover{
+      background:#e2e8f0;
+      transform:scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-container">
+      <h1>MyPortfolio</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="hobbies.html">Hobbies</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      
+      </ul>
+    </div>
+  </header>
+
+  <section>
+    <h2>My Hobbies</h2>
+    <p>These are the things I love doing in my life.</p>
+
+    <div class="grid">
+      <a class="card" href="guitar.html"> Guitarist</a>
+      <a class="card" href="bike.html"> Biker</a>
+      <a class="card" href="farm.html"> Farmer</a>
+      <a class="card" href="gym.html"> Gym Rat</a>
+      <a class="card" href="dj.html"> DJ</a>
+    </div>
+  </section>
+
+</body>
+</html>
